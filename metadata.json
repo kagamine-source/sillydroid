@@ -1,0 +1,8 @@
+{
+  "name": "SillyDroid",
+  "description": "安卓原生 SillyTavern 重制版（轻量标准版），支持 PNG/JSON 角色卡、世界书、预设、多存档分支与自定义 OpenAI/Gemini API。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
